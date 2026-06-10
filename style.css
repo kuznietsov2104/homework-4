@@ -1,0 +1,42 @@
+h1 {
+    color: red;
+}
+
+.title {
+    color: blue;
+}
+
+#main {
+    color: green;
+}
+
+input[type="text"] {
+    width: 300px;
+    background-color: rgb(10, 188, 49);
+}
+
+div p {
+    color: orange;
+}
+
+section > h2 {
+    text-decoration: underline;
+}
+
+section div h2 {
+    border-bottom: 1px solid #000;
+}
+
+p.text {
+    background-color: pink;
+}
+
+h2#movie {
+    color: gold;
+    font-size: 24px;
+}
+
+input.form[type="email"] {
+    width: 400px;
+    background: lightgreen;
+}
